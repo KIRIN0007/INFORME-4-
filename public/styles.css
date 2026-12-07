@@ -51,7 +51,7 @@ h1,h2,h3,p { margin: 0; }
 .eyebrow, .panel-label { display: flex; align-items: center; gap: 10px; font: 600 .78rem/1.28 var(--mono); text-transform: uppercase; letter-spacing: .105em; color: var(--lime); }
 .signal { width: 8px; height: 8px; display: inline-block; flex: none; border-radius: 100%; background: var(--lime); box-shadow: 0 0 13px #d7ff5077; }
 .purple-signal { background: var(--pink); box-shadow: 0 0 13px #f899fc77; }
-.hero h1 { margin: 12px 0 20px; font: 800 clamp(4rem, 8.6vw, 8.3rem)/.82 var(--display); text-transform: uppercase; letter-spacing: -.012em; }
+.hero h1 { margin: 12px 0 20px; font: 800 clamp(4rem, 8.6vw, 8.3rem)/.86 var(--display); text-transform: uppercase; letter-spacing: -.012em; }
 .hero h1 em { font-style: normal; color: var(--lime); }
 .hero-intro { max-width: 410px; color: #e4dce9; font-size: clamp(1.02rem, 1.8vw, 1.19rem); line-height: 1.45; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 31px; }
