@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram id="flujo-arcade" name="Navegación y actividades del arcade">
+    <mxGraphModel dx="1150" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1150" pageHeight="880" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Navegación y actividades del arcade" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=28;fontStyle=1;fontColor=#182B47;" vertex="1" parent="1">
+          <mxGeometry x="44" y="24" width="1000" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="inicio" value="Abrir la portada" style="rounded=1;arcSize=32;whiteSpace=wrap;html=1;fillColor=#182B47;strokeColor=#182B47;fontColor=#FFFFFF;fontStyle=1;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="420" y="95" width="300" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="elegir" value="Elegir sección" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF3C8;strokeColor=#A97914;fontColor=#412D04;fontStyle=1;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="445" y="192" width="250" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="jugar" value="Elegir Oráculo Sí/No, Memoria estelar o Pulso neón" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EDF4FF;strokeColor=#315D91;fontColor=#172B46;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="50" y="358" width="300" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="serie" value="Leer controles y completar una ronda" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EDF4FF;strokeColor=#315D91;fontColor=#172B46;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="50" y="482" width="300" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="resultado" value="Consultar el resultado de la ronda" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#E3F8EC;strokeColor=#247252;fontColor=#164737;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="50" y="615" width="300" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="lab" value="Abrir el laboratorio y cargar el modelo ID3" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EDF4FF;strokeColor=#315D91;fontColor=#172B46;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="420" y="358" width="300" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="preguntas" value="Responder hasta tres preguntas" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EDF4FF;strokeColor=#315D91;fontColor=#172B46;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="420" y="482" width="300" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="perfil" value="Leer el perfil y revisar la ruta de decisión" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#E3F8EC;strokeColor=#247252;fontColor=#164737;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="420" y="615" width="300" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="informe" value="Consultar la tabla del Informe 4 y la malla PIAD-428" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EDF4FF;strokeColor=#315D91;fontColor=#172B46;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="790" y="358" width="300" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="evidencias" value="Abrir las evidencias del proyecto o descargar esquemas" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#E3F8EC;strokeColor=#247252;fontColor=#164737;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="790" y="615" width="300" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="volver" value="Volver a elegir una actividad" style="rounded=1;arcSize=32;whiteSpace=wrap;html=1;fillColor=#453273;strokeColor=#453273;fontColor=#FFFFFF;fontStyle=1;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="420" y="774" width="300" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="inicio" target="elegir">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow2" value="Juegos" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="elegir" target="jugar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow3" value="Laboratorio" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="elegir" target="lab">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow4" value="Informe" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="elegir" target="informe">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="jugar" target="serie">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="serie" target="resultado">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="lab" target="preguntas">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="preguntas" target="perfil">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="informe" target="evidencias">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="resultado" target="volver">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="perfil" target="volver">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="evidencias" target="volver">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="proceso-id3" name="Entrenamiento y publicación del árbol ID3">
+    <mxGraphModel dx="1150" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1150" pageHeight="880" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Entrenamiento y publicación del árbol ID3" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=28;fontStyle=1;fontColor=#182B47;" vertex="1" parent="1">
+          <mxGeometry x="44" y="24" width="1000" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="datos" value="Leer los perfiles ficticios del CSV" style="rounded=1;arcSize=32;whiteSpace=wrap;html=1;fillColor=#182B47;strokeColor=#182B47;fontColor=#FFFFFF;fontStyle=1;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="144" y="88" width="390" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="entropia" value="Contar perfiles y calcular la entropía del nodo" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EDF4FF;strokeColor=#315D91;fontColor=#172B46;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="144" y="171" width="390" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="homogeneo" value="¿Hay un solo perfil o ya se usaron todas las variables?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF3C8;strokeColor=#A97914;fontColor=#412D04;fontStyle=1;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="128" y="260" width="420" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ganancia" value="Calcular la ganancia de información de cada variable disponible" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EDF4FF;strokeColor=#315D91;fontColor=#172B46;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="144" y="413" width="390" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="comparar" value="¿Existe una ganancia positiva?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF3C8;strokeColor=#A97914;fontColor=#412D04;fontStyle=1;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="128" y="509" width="420" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="dividir" value="Dividir por la mejor variable y entrenar cada grupo con las restantes" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EDF4FF;strokeColor=#315D91;fontColor=#172B46;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="144" y="652" width="390" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="mayoria" value="Crear una hoja con el perfil más frecuente" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#E3F8EC;strokeColor=#247252;fontColor=#164737;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="706" y="459" width="330" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="entregar" value="Exportar el árbol entrenado a modelo.json y recorrerlo en el navegador" style="rounded=1;arcSize=32;whiteSpace=wrap;html=1;fillColor=#453273;strokeColor=#453273;fontColor=#FFFFFF;fontStyle=1;fontSize=16;spacing=9;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="496" y="789" width="550" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="datos" target="entropia">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="entropia" target="homogeneo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow3" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="homogeneo" target="mayoria">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow4" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="homogeneo" target="ganancia">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ganancia" target="comparar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow6" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="comparar" target="mayoria">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow7" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="comparar" target="dividir">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow8" value="Con el árbol completo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="dividir" target="entregar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow9" value="Si la raíz queda como hoja" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#61758C;strokeWidth=1.5;fontSize=13;fontColor=#223A57;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="mayoria" target="entregar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

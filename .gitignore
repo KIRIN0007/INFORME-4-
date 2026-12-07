@@ -1,0 +1,4 @@
+/entrega-privada/
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.class

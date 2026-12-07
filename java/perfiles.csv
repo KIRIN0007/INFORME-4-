@@ -1,0 +1,37 @@
+id;presion;equipo;meta;perfil;escenario
+01;baja;solo;resolver;Estrategia;Organizar recursos antes de cruzar un mapa
+02;baja;solo;resolver;Estrategia;Ordenar pistas de una ruta en una cuadrícula
+03;baja;solo;resolver;Estrategia;Elegir una secuencia de acciones para abrir una puerta
+04;baja;solo;construir;Creatividad;Diseñar un refugio con piezas de varios tamaños
+05;baja;solo;construir;Creatividad;Inventar un puente con un conjunto acotado de bloques
+06;baja;solo;construir;Creatividad;Crear un jardín con objetos coleccionados
+07;baja;solo;resistir;Estrategia;Planificar el uso de provisiones entre rondas
+08;baja;solo;resistir;Estrategia;Ubicar defensas antes de iniciar la ronda
+09;baja;solo;resistir;Reflejos;Esquivar proyectiles de una secuencia espaciada
+10;baja;grupo;resolver;Cooperación;Compartir pistas que aparecen por separado
+11;baja;grupo;resolver;Cooperación;Coordinar turnos para abrir tres rutas
+12;baja;grupo;resolver;Estrategia;Acordar un orden de trabajo para ahorrar recursos
+13;baja;grupo;construir;Creatividad;Diseñar un escenario con una paleta libre
+14;baja;grupo;construir;Creatividad;Inventar un recorrido con caminos alternativos
+15;baja;grupo;construir;Cooperación;Repartir materiales y ensamblar una figura colectiva
+16;baja;grupo;resistir;Cooperación;Relevar a quienes protegen una posición
+17;baja;grupo;resistir;Cooperación;Repartir provisiones entre integrantes
+18;baja;grupo;resistir;Cooperación;Mantener activas dos zonas por turnos
+19;alta;solo;resolver;Reflejos;Identificar el símbolo correcto antes de que cambie
+20;alta;solo;resolver;Reflejos;Seguir señales breves en un tablero
+21;alta;solo;resolver;Estrategia;Elegir el orden de tres acciones con tiempo limitado
+22;alta;solo;construir;Creatividad;Ensamblar una composición con piezas que van apareciendo
+23;alta;solo;construir;Creatividad;Inventar una salida con objetos antes de que cierre el paso
+24;alta;solo;construir;Reflejos;Colocar piezas según señales cada vez más rápidas
+25;alta;solo;resistir;Reflejos;Esquivar obstáculos acelerados en una pista
+26;alta;solo;resistir;Reflejos;Cambiar de carril al detectar destellos
+27;alta;solo;resistir;Reflejos;Activar un escudo en el instante indicado
+28;alta;grupo;resolver;Cooperación;Intercambiar claves breves entre dos pantallas
+29;alta;grupo;resolver;Cooperación;Sincronizar pulsaciones para abrir una salida
+30;alta;grupo;resolver;Estrategia;Priorizar rutas antes de que cambie el mapa
+31;alta;grupo;construir;Cooperación;Asignar piezas en paralelo para reparar un puente
+32;alta;grupo;construir;Cooperación;Armar una estación con piezas de varios participantes
+33;alta;grupo;construir;Creatividad;Improvisar un patrón común con piezas aleatorias
+34;alta;grupo;resistir;Reflejos;Saltar por turnos al aparecer un destello
+35;alta;grupo;resistir;Reflejos;Esquivar obstáculos que cambian cada segundo
+36;alta;grupo;resistir;Cooperación;Coordinar señales de cobertura cuando se agota el tiempo

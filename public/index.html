@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e1a">
+  <meta name="description" content="Tres minijuegos originales y un laboratorio de árboles de decisión de PIAD-428.">
+  <title>Arcade de decisiones · Informe 4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="juegos.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#principal">Saltar al contenido</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#principal"><span class="brand-mark" aria-hidden="true">✦</span><span>ARCADE <small>DE DECISIONES</small></span></a>
+      <nav aria-label="Navegación principal">
+        <a href="#jugar">Jugar</a><a href="#laboratorio">Laboratorio</a><a href="#informe">Informe</a>
+      </nav>
+      <button class="motion-button" id="motion-button" type="button" aria-pressed="false"><span aria-hidden="true">Ⅱ</span><span id="motion-label">Pausar fondo</span></button>
+    </div>
+  </header>
+
+  <main id="principal">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-scene" aria-hidden="true">
+        <div class="hero-art"></div><div class="hero-grid"></div><div class="hero-glow"></div><div class="hero-sparks"></div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal"></span> Informe 4 · PIAD-428</p>
+        <h1 id="hero-title">Arcade de<br><em>decisiones</em></h1>
+        <p class="hero-intro">Juega tres retos y sigue las ramas de un árbol que recomienda tu próximo videojuego.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#jugar">Entrar al arcade <span aria-hidden="true">↘</span></a>
+          <a class="button outline" href="#laboratorio">Explorar el laboratorio <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <span class="hero-readout" aria-hidden="true">● &nbsp; 03 RETOS &nbsp; / &nbsp; 01 ÁRBOL</span>
+    </section>
+
+    <section class="wrap section" id="jugar" aria-labelledby="games-title">
+      <div class="section-head">
+        <div><p class="eyebrow">Sala de juegos</p><h2 id="games-title">Elige tu reto</h2></div>
+        <p>Las mejores marcas se guardan en este navegador.</p>
+      </div>
+      <div class="game-cards">
+        <article class="game-card oracle">
+          <div class="card-art"><span class="card-type">Lógica</span><div class="card-object" aria-hidden="true"><i></i><b></b><em></em></div></div>
+          <div class="card-body">
+            <h3>Oráculo Sí/No</h3><p>Piensa en un personaje espacial y comprueba si el árbol lo adivina.</p>
+            <div class="card-foot"><span class="record" id="record-oracle">Sin marca</span><button class="card-launch" type="button" data-game="oracle" aria-label="Jugar Oráculo Sí/No">Jugar <span aria-hidden="true">↗</span></button></div>
+          </div>
+        </article>
+        <article class="game-card memory">
+          <div class="card-art"><span class="card-type">Memoria</span><div class="card-object" aria-hidden="true"><i>✦</i><b>✺</b><em>✦</em></div></div>
+          <div class="card-body">
+            <h3>Memoria estelar</h3><p>Revela dos cartas por turno y encuentra todos los pares del tablero.</p>
+            <div class="card-foot"><span class="record" id="record-memory">Sin marca</span><button class="card-launch" type="button" data-game="memory" aria-label="Jugar Memoria estelar">Jugar <span aria-hidden="true">↗</span></button></div>
+          </div>
+        </article>
+        <article class="game-card pulse">
+          <div class="card-art"><span class="card-type">Reflejos</span><div class="card-object" aria-hidden="true"><i></i><b></b><em>✦</em></div></div>
+          <div class="card-body">
+            <h3>Pulso neón</h3><p>Espera la señal y reacciona a tiempo. Anticiparte cuesta una ronda.</p>
+            <div class="card-foot"><span class="record" id="record-pulse">Sin marca</span><button class="card-launch" type="button" data-game="pulse" aria-label="Jugar Pulso neón">Jugar <span aria-hidden="true">↗</span></button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="laboratorio" aria-labelledby="lab-title">
+      <div class="section-head">
+        <div><p class="eyebrow">Laboratorio ID3</p><h2 id="lab-title">Encuentra tu perfil</h2></div>
+        <p>Responde y explora el árbol entrenado en Java con perfiles ficticios.</p>
+      </div>
+      <div class="lab-layout">
+        <article class="panel recommend">
+          <div class="panel-label"><span class="signal"></span> Recomendador</div>
+          <div id="recommendation" aria-live="polite"><p>Cargando el modelo…</p></div>
+          <div id="answer-options" class="answer-options"></div>
+          <ol class="decision-path" id="decision-path" aria-label="Respuestas elegidas" hidden></ol>
+          <button type="button" id="reset-model" class="button outline" hidden>Volver a empezar</button>
+        </article>
+        <article class="panel tree-panel">
+          <div class="panel-label"><span class="signal purple-signal"></span> Árbol de decisiones</div>
+          <p class="tree-meta" id="tree-meta"></p>
+          <div class="tree-view" id="tree-view" aria-label="Estructura del árbol"></div>
+          <div class="traversals" aria-label="Recorridos recursivos">
+            <button class="button outline" type="button" id="preorder" disabled>Preorden</button>
+            <button class="button outline" type="button" id="postorder" disabled>Postorden</button>
+          </div>
+          <output class="traversal-result" id="traversal-result" aria-live="polite">Elige un recorrido para ver su secuencia.</output>
+        </article>
+      </div>
+      <details class="references">
+        <summary>Videojuegos de referencia por perfil</summary>
+        <ul class="reference-grid">
+          <li><strong>Estrategia</strong><a href="https://store.steampowered.com/app/570/Dota_2/" target="_blank" rel="noopener noreferrer">Dota 2 ↗</a> <span>Coordina roles y planifica jugadas en equipo.</span></li>
+          <li><strong>Creatividad</strong><a href="https://www.minecraft.net/es-es/about-minecraft" target="_blank" rel="noopener noreferrer">Minecraft ↗</a> <span>Explora mundos y construye con libertad.</span></li>
+          <li><strong>Cooperación</strong><a href="https://www.team17.com/games/overcooked-2" target="_blank" rel="noopener noreferrer">Overcooked! 2 ↗</a> <span>Reparte tareas para servir pedidos a tiempo.</span></li>
+          <li><strong>Reflejos</strong><a href="https://www.rocketleague.com/" target="_blank" rel="noopener noreferrer">Rocket League ↗</a> <span>Combina conducción rápida y fútbol arcade.</span></li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="wrap section" id="informe" aria-labelledby="report-title">
+      <div class="section-head">
+        <div><p class="eyebrow">SENATI · IV semestre</p><h2 id="report-title">Malla del Informe 4</h2></div>
+        <p>Artificial Intelligence with Machine Learning in Java<br>Semanas 13 a 16 · 24 h curriculares</p>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Malla curricular de las semanas 13 a 16">
+        <table>
+          <thead><tr><th scope="col">Semana</th><th scope="col">Tarea y operaciones</th><th scope="col">Aplicación y evidencia</th><th scope="col">Horas</th></tr></thead>
+          <tbody>
+            <tr><td>13</td><th scope="row">HT-01 · Explica el uso de la IA<small>HO-01 a HO-04</small></th><td>El laboratorio distingue datos y etiquetas, y usa clasificación supervisada. El cuaderno compara clasificación, regresión y agrupamiento.</td><td>6 h</td></tr>
+            <tr><td>14–15</td><th scope="row">HT-02 · Utiliza recursividad en la programación<small>HO-05 a HO-08</small></th><td>Oráculo Sí/No y estructura de árbol. Recorridos preorden y postorden en el laboratorio.</td><td>12 h</td></tr>
+            <tr><td>16</td><th scope="row">HT-03 · Construye algoritmo de árbol de decisiones<small>HO-09 a HO-11</small></th><td>Entrenamiento ID3 en Java, cálculo de entropía y ganancia, exportación y evaluación con Jupyter.</td><td>6 h</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-source">Fuente curricular: PIAD-428_CONTENIDO, catálogo 202310, pp. 2–3.</p>
+      <div class="resource-list">
+        <a class="resource" href="esquemas/arcade.drawio" download><span aria-hidden="true">◇</span><span><strong>Esquemas editables</strong><small>Flujo del arcade e ID3 · draw.io</small></span><span class="resource-arrow" aria-hidden="true">↓</span></a>
+        <a class="resource" href="https://github.com/KIRIN0007/INFORME-4-/blob/main/analisis/Analisis%20del%20arcade.ipynb"><span aria-hidden="true">⌗</span><span><strong>Cuaderno de análisis</strong><small>Datos, árbol y evaluación · Jupyter</small></span><span class="resource-arrow" aria-hidden="true">↗</span></a>
+        <a class="resource" href="https://github.com/KIRIN0007/INFORME-4-"><span aria-hidden="true">⌘</span><span><strong>Código fuente</strong><small>Java, interfaz y Markdown · GitHub</small></span><span class="resource-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><span>Arcade de decisiones · PIAD-428</span><a href="#principal">Volver arriba ↑</a></div></footer>
+
+  <dialog id="game-drawer" aria-labelledby="game-title">
+    <div class="dialog-head"><h2 id="game-title">Minijuego</h2><form method="dialog"><button class="dialog-close" aria-label="Cerrar minijuego">×</button></form></div>
+    <div id="game-root"></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,30 @@
+flowchart TD
+  inicio(["Abrir la portada"]):::start
+  elegir{"Elegir sección"}:::decision
+  jugar["Elegir Oráculo Sí/No, Memoria estelar o Pulso neón"]:::step
+  serie["Leer controles y completar una ronda"]:::step
+  resultado["Consultar el resultado de la ronda"]:::result
+  lab["Abrir el laboratorio y cargar el modelo ID3"]:::step
+  preguntas["Responder hasta tres preguntas"]:::step
+  perfil["Leer el perfil y revisar la ruta de decisión"]:::result
+  informe["Consultar la tabla del Informe 4 y la malla PIAD-428"]:::step
+  evidencias["Abrir las evidencias del proyecto o descargar esquemas"]:::result
+  volver(["Volver a elegir una actividad"]):::finish
+  inicio --> elegir
+  elegir -->|"Juegos"| jugar
+  elegir -->|"Laboratorio"| lab
+  elegir -->|"Informe"| informe
+  jugar --> serie
+  serie --> resultado
+  lab --> preguntas
+  preguntas --> perfil
+  informe --> evidencias
+  resultado --> volver
+  perfil --> volver
+  evidencias --> volver
+
+  classDef start fill:#182B47,stroke:#182B47,color:#fff
+  classDef step fill:#EDF4FF,stroke:#315D91,color:#172B46
+  classDef decision fill:#FFF3C8,stroke:#A97914,color:#412D04
+  classDef result fill:#E3F8EC,stroke:#247252,color:#164737
+  classDef finish fill:#453273,stroke:#453273,color:#fff

@@ -1,0 +1,82 @@
+{
+  "samples": 36,
+  "features": [
+    { "id": "presion", "label": "¿Cómo quieres jugar?", "options": [{ "value": "baja", "label": "A mi ritmo" }, { "value": "alta", "label": "Con presión" }] },
+    { "id": "equipo", "label": "¿Con quién prefieres jugar?", "options": [{ "value": "solo", "label": "En solitario" }, { "value": "grupo", "label": "En equipo" }] },
+    { "id": "meta", "label": "¿Qué objetivo te atrae?", "options": [{ "value": "resolver", "label": "Resolver un reto" }, { "value": "construir", "label": "Construir algo" }, { "value": "resistir", "label": "Resistir una ronda" }] }
+  ],
+  "tree": {
+    "feature": "meta",
+    "gain": 0.6180559644107748,
+    "fallback": "Cooperación",
+    "children": {
+      "resolver": {
+        "feature": "equipo",
+        "gain": 0.5408520829727552,
+        "fallback": "Estrategia",
+        "children": {
+          "solo": {
+            "feature": "presion",
+            "gain": 0.4591479170272448,
+            "fallback": "Estrategia",
+            "children": {
+              "baja": { "label": "Estrategia" },
+              "alta": { "label": "Reflejos" }
+            }
+          },
+          "grupo": { "label": "Cooperación" }
+        }
+      },
+      "construir": {
+        "feature": "equipo",
+        "gain": 0.36371066471669,
+        "fallback": "Creatividad",
+        "children": {
+          "solo": {
+            "feature": "presion",
+            "gain": 0.19087450462110933,
+            "fallback": "Creatividad",
+            "children": {
+              "baja": { "label": "Creatividad" },
+              "alta": { "label": "Creatividad" }
+            }
+          },
+          "grupo": {
+            "feature": "presion",
+            "gain": 0.08170416594551044,
+            "fallback": "Creatividad",
+            "children": {
+              "baja": { "label": "Creatividad" },
+              "alta": { "label": "Cooperación" }
+            }
+          }
+        }
+      },
+      "resistir": {
+        "feature": "equipo",
+        "gain": 0.540852082972755,
+        "fallback": "Reflejos",
+        "children": {
+          "solo": {
+            "feature": "presion",
+            "gain": 0.4591479170272448,
+            "fallback": "Reflejos",
+            "children": {
+              "baja": { "label": "Estrategia" },
+              "alta": { "label": "Reflejos" }
+            }
+          },
+          "grupo": {
+            "feature": "presion",
+            "gain": 0.4591479170272448,
+            "fallback": "Cooperación",
+            "children": {
+              "baja": { "label": "Cooperación" },
+              "alta": { "label": "Reflejos" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

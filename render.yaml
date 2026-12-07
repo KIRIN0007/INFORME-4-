@@ -1,0 +1,7 @@
+services:
+  - type: web
+    runtime: static
+    name: arcade-informe-4
+    branch: main
+    buildCommand: test -s public/index.html && test -s public/styles.css && test -s public/app.js && test -s public/juegos.js && test -s public/arcade.webp && test -s public/data/modelo.json && test -s public/esquemas/arcade.drawio
+    staticPublishPath: public

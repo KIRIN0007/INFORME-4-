@@ -1,0 +1,24 @@
+flowchart TD
+  datos(["Leer los perfiles ficticios del CSV"]):::start
+  entropia["Contar perfiles y calcular la entropía del nodo"]:::step
+  homogeneo{"¿Hay un solo perfil o ya se usaron todas las variables?"}:::decision
+  ganancia["Calcular la ganancia de información de cada variable disponible"]:::step
+  comparar{"¿Existe una ganancia positiva?"}:::decision
+  dividir["Dividir por la mejor variable y entrenar cada grupo con las restantes"]:::step
+  mayoria["Crear una hoja con el perfil más frecuente"]:::result
+  entregar(["Exportar el árbol entrenado a modelo.json y recorrerlo en el navegador"]):::finish
+  datos --> entropia
+  entropia --> homogeneo
+  homogeneo -->|"Sí"| mayoria
+  homogeneo -->|"No"| ganancia
+  ganancia --> comparar
+  comparar -->|"No"| mayoria
+  comparar -->|"Sí"| dividir
+  dividir -->|"Con el árbol completo"| entregar
+  mayoria -->|"Si la raíz queda como hoja"| entregar
+
+  classDef start fill:#182B47,stroke:#182B47,color:#fff
+  classDef step fill:#EDF4FF,stroke:#315D91,color:#172B46
+  classDef decision fill:#FFF3C8,stroke:#A97914,color:#412D04
+  classDef result fill:#E3F8EC,stroke:#247252,color:#164737
+  classDef finish fill:#453273,stroke:#453273,color:#fff
